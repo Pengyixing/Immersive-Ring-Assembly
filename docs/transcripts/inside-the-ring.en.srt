@@ -1,199 +1,219 @@
 1
-00:00:00,630 --> 00:00:05,140
-Look up at the crown. Is the last segment in place?
+00:00:00,610 --> 00:00:02,620
+Look up at that last piece.
 
 2
-00:00:05,230 --> 00:00:08,740
-From the front, the two markers almost overlap.
+00:00:02,660 --> 00:00:04,900
+Would you say it's in place?
 
 3
-00:00:08,830 --> 00:00:10,920
-The radius and angle match.
+00:00:05,210 --> 00:00:08,340
+From here, the two markers almost overlap.
 
 4
-00:00:10,960 --> 00:00:15,240
-The key is still 1.434 m short along the tunnel axis.
+00:00:08,410 --> 00:00:10,680
+The radius and angle match.
 
 5
-00:00:15,330 --> 00:00:19,840
-From one walkway, the far joint can be hard to see.
+00:00:10,750 --> 00:00:12,730
+But along the tunnel axis,
 
 6
-00:00:19,930 --> 00:00:24,500
-The site Mac streams 360° video to Vision Pro.
+00:00:12,770 --> 00:00:15,680
+it's still nearly a meter and a half short.
 
 7
-00:00:24,540 --> 00:00:27,240
-Turn your head to look around.
+00:00:15,750 --> 00:00:19,430
+From this walkway, the gripper blocks your view of the joint.
 
 8
-00:00:27,330 --> 00:00:29,140
-Need to see behind the equipment?
+00:00:20,030 --> 00:00:24,430
+The Mac on site streams live panoramic video to Vision Pro.
 
 9
-00:00:29,180 --> 00:00:32,840
-Step inside the 3D model and change position.
+00:00:24,500 --> 00:00:27,080
+Just turn your head to look around.
 
 10
-00:00:32,930 --> 00:00:36,550
-The hoist lowers one segment at a time.
+00:00:27,350 --> 00:00:29,570
+Still can't see past the gripper?
 
 11
-00:00:36,590 --> 00:00:41,040
-The trolley carries it along the rails to the gripper.
+00:00:29,610 --> 00:00:32,670
+Step into the model and walk around it.
 
 12
-00:00:41,130 --> 00:00:43,390
-In practice, move with your left hand.
+00:00:33,170 --> 00:00:36,590
+Watch the hoist lower one segment at a time.
 
 13
-00:00:43,430 --> 00:00:47,840
-Use your right to slide, extend and rotate the gripper.
+00:00:37,400 --> 00:00:40,500
+The trolley brings it right under the gripper.
 
 14
-00:00:47,930 --> 00:00:50,050
-The cyan outline marks the target.
+00:00:41,120 --> 00:00:44,110
+In practice, move around with your left hand.
 
 15
-00:00:50,090 --> 00:00:53,340
-Fine control engages as the gripper approaches.
+00:00:44,150 --> 00:00:47,900
+Your right hand can slide, extend or rotate the gripper.
 
 16
-00:00:53,430 --> 00:00:56,710
-Yellow warns of proximity. Red marks contact.
+00:00:47,970 --> 00:00:50,340
+That cyan outline is your target.
 
 17
-00:00:56,750 --> 00:00:59,240
-The warning stays until you back away.
+00:00:50,380 --> 00:00:53,340
+As you get closer, the controls slow down.
 
 18
-00:00:59,330 --> 00:01:02,220
-Three light pulses signal alignment.
+00:00:53,410 --> 00:00:56,770
+Yellow means you're close. Red means contact.
 
 19
-00:01:02,260 --> 00:01:04,070
-Two pulses confirm a grip.
+00:00:56,840 --> 00:00:59,290
+The warning stays until you back away.
 
 20
-00:01:04,110 --> 00:01:07,040
-Keep your eyes on the center hole.
+00:00:59,360 --> 00:01:02,720
+Feel those three quick taps? You're lined up.
 
 21
-00:01:07,130 --> 00:01:12,040
-In the walkthrough, pause as the gripper locks.
+00:01:02,790 --> 00:01:05,190
+Two more, and you've got a firm grip.
 
 22
-00:01:12,130 --> 00:01:17,240
-Move to the side to see how the pin meets the center hole.
+00:01:05,250 --> 00:01:07,280
+All without looking down.
 
 23
-00:01:17,330 --> 00:01:19,610
-The segment lifts. The cart backs out.
+00:01:07,340 --> 00:01:11,090
+Let's pause the demo just before the gripper locks.
 
 24
-00:01:19,650 --> 00:01:23,490
-Start at the bottom and alternate sides.
+00:01:12,080 --> 00:01:13,760
+Move to the side.
 
 25
-00:01:23,730 --> 00:01:27,560
-Watch one segment go in, then try it yourself.
+00:01:13,800 --> 00:01:16,500
+See how the pin lines up with the hole?
 
 26
-00:01:27,600 --> 00:01:31,140
-Where did your alignment start to drift?
+00:01:17,380 --> 00:01:21,450
+As the gripper lifts the segment, the trolley rolls back.
 
 27
-00:01:31,230 --> 00:01:36,440
-A colleague wearing XREAL glasses shares your position.
+00:01:21,520 --> 00:01:25,320
+We start at the bottom, then alternate sides.
 
 28
-00:01:36,530 --> 00:01:38,340
-The operator watches the gripper.
+00:01:25,440 --> 00:01:28,900
+Pick a move, replay it, then try it yourself.
 
 29
-00:01:38,380 --> 00:01:42,440
-The observer can turn to check the gap on the far side.
+00:01:28,940 --> 00:01:31,150
+Where did you start to drift?
 
 30
-00:01:42,530 --> 00:01:48,110
-A trainer can give pointers without changing the view.
+00:01:31,300 --> 00:01:35,750
+With XREAL glasses, your instructor shares your spot in the model.
 
 31
-00:01:48,430 --> 00:01:51,630
-Seven standard and two adjacent segments are in place.
+00:01:36,410 --> 00:01:38,900
+While you keep your eyes on the gripper,
 
 32
-00:01:51,670 --> 00:01:54,940
-A wedge-shaped gap remains at the crown.
+00:01:38,940 --> 00:01:42,170
+they can turn to check the joint on the far side.
 
 33
-00:01:55,030 --> 00:01:57,180
-Back to the key segment.
+00:01:42,970 --> 00:01:44,770
+They might spot a gap you missed
 
 34
-00:01:57,220 --> 00:02:00,640
-Watch the axial offset on the right.
+00:01:44,810 --> 00:01:47,330
+without ever taking over your view.
 
 35
-00:02:00,730 --> 00:02:05,180
-The key slides along the axis. The sloping joints close.
+00:01:48,480 --> 00:01:51,430
+Now, nine of the ten segments are in place.
 
 36
-00:02:05,220 --> 00:02:07,700
-Ten segments form one ring.
+00:01:51,470 --> 00:01:54,960
+That last gap at the crown is for the key segment.
 
 37
-00:02:08,130 --> 00:02:11,560
-If a remote action feels a beat late,
+00:01:55,090 --> 00:01:57,060
+Remember the opening shot?
 
 38
-00:02:11,600 --> 00:02:13,840
-where did the delay occur?
+00:01:57,100 --> 00:02:00,140
+Watch the number on the right drop to zero.
 
 39
-00:02:13,930 --> 00:02:15,980
-Take this simulated rotation request.
+00:02:00,830 --> 00:02:04,950
+The key slides in. The joints close on either side.
 
 40
-00:02:16,020 --> 00:02:20,940
-The gateway replied in 95 ms.
+00:02:05,020 --> 00:02:07,960
+Ten segments. One complete ring.
 
 41
-00:02:21,030 --> 00:02:24,960
-For 18 frames captured around that request,
+00:02:08,370 --> 00:02:11,270
+What if the gripper feels slow to respond?
 
 42
-00:02:25,000 --> 00:02:28,640
-the median delay to software display was 245 ms.
+00:02:11,310 --> 00:02:13,190
+Where's the delay?
 
 43
-00:02:28,730 --> 00:02:30,580
-The gateway accepted the command.
+00:02:14,020 --> 00:02:17,370
+In this example, we ask the gripper to turn.
 
 44
-00:02:30,620 --> 00:02:32,830
-No independent feedback arrived.
+00:02:17,560 --> 00:02:20,940
+The gateway replies in 95 milliseconds.
 
 45
-00:02:32,870 --> 00:02:36,440
-The final position still needs to be verified.
+00:02:21,010 --> 00:02:22,940
+Video has its own delay.
 
 46
-00:02:36,530 --> 00:02:39,990
-Compare timeout counts across trials.
+00:02:23,010 --> 00:02:24,920
+Across these 18 frames,
 
 47
-00:02:40,030 --> 00:02:43,940
-How soon did 95% of replies arrive?
+00:02:24,960 --> 00:02:28,630
+the median delay was 245 milliseconds.
 
 48
-00:02:44,030 --> 00:02:47,060
-Experience tells you where to look.
+00:02:28,710 --> 00:02:31,350
+So, did the machine actually turn?
 
 49
-00:02:47,100 --> 00:02:51,140
-The immersive model shows how far you are off target.
+00:02:31,430 --> 00:02:33,870
+We can't tell from the reply alone.
 
 50
-00:02:51,230 --> 00:02:56,180
-The crew can review each command together.
+00:02:33,910 --> 00:02:36,600
+There's no independent confirmation.
+
+51
+00:02:36,680 --> 00:02:39,410
+To compare runs, count the timeouts.
+
+52
+00:02:39,490 --> 00:02:44,030
+Then check how fast 95 percent of the replies came back.
+
+53
+00:02:44,160 --> 00:02:47,200
+Remember how close that last piece looked?
+
+54
+00:02:47,280 --> 00:02:51,120
+In the model, you can walk around it and measure the gap.
+
+55
+00:02:51,490 --> 00:02:55,630
+And with the log, the whole crew can go back and see what happened.

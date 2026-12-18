@@ -3,7 +3,7 @@ const repo = 'https://github.com/Pengyixing/Immersive-Ring-Assembly';
 const byId = id => document.getElementById(id);
 const video = byId('film');
 const start = byId('play');
-const revision = '95eac402';
+const revision = '0798a8a0';
 function asset(id,ext){
  const path=(ext==='jpg'?'images/':'media/')+id+'.'+ext;
  return id==='inside-the-ring' && location.protocol!=='file:' ? path+'?v='+revision : path;
@@ -63,7 +63,7 @@ function localize(){
  byId('repository').href=repo+tr('','/blob/main/README.zh-CN.md');
  byId('browse').textContent=tr('Film library','视频目录');
  byId('stills').textContent=tr('From the visionOS simulator','visionOS 模拟器画面');
- byId('credit').textContent=tr('Training model · Synthetic trial data · Original score · Mandarin AI narration in the overview','模拟训练 · 复盘数据为合成示例 · 原创配乐 · 介绍片采用 AI 普通话配音');
+ byId('credit').textContent=tr('Training model · Synthetic trial data · Original score · AI English narration in the overview','模拟训练 · 复盘数据为合成示例 · 原创配乐 · 介绍片采用 AI 英文配音');
  byId('script').textContent=tr('Transcript ↗','双语文稿 ↗');
  byId('markers').setAttribute('aria-label',tr('Chapters','介绍片章节'));
  byId('error').textContent=tr('Unable to play here. Try the MP4 link above.','播放失败，请尝试上方的 MP4 链接。');
@@ -97,8 +97,9 @@ function load(i,run=false){
  document.title=text+' · TSJY';
  byId('label').textContent=(i===0?tr('Overview film','介绍片'):tr('Short film','短片'))+'   /   '+time(len);
  byId('summary').textContent=tr(about,aboutCN);
- byId('source').textContent=i===0?tr('Mandarin audio · EN + 中文 captions','普通话配音 · 中英双语字幕'):platform+'   /   '+tr('EN + 中文','中英双语');
+ byId('source').textContent=i===0?tr('English audio · EN + 中文 captions','英文配音 · 中英双语字幕'):platform+'   /   '+tr('EN + 中文','中英双语');
  byId('srt').hidden=i!==0;
+ byId('srt').href='transcripts/inside-the-ring.en.srt'+(location.protocol==='file:'?'':'?v='+revision);
  byId('srt').textContent=tr('↓ English SRT','↓ 英文字幕');
  byId('file').href=asset(id,'mp4');
  byId('script').href=repo+'/blob/main/docs/transcripts/'+id+'.md';

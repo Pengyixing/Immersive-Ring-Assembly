@@ -5,7 +5,7 @@
 ## Public demonstration materials
 
 - The films illustrate an offline assembly exercise and a review of synthetic trial data. They combine desktop model recordings, visionOS simulator output, replayed hand inputs and the Unity viewer renderer with bilingual captions and an original instrumental score. The XREAL clip is a simulated head turn rendered from the receiver's pickup pose. The films are not a recording of operating machinery.
-- *Inside the ring* includes a Mandarin voice track synthesized locally with [Kokoro v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) through [sherpa-onnx](https://k2-fsa.github.io/sherpa/onnx/tts/all/Chinese-English/kokoro-multi-lang-v1_1.html). The repository contains the finished film, with no voice model or recording of an operator. The panoramic still illustrates the field camera position. The timing chart uses [22 synthetic requests](macOS/tsjy/Trial002.json).
+- *Inside the ring* includes an English voice track synthesized locally with [Kokoro v1.0](https://huggingface.co/hexgrad/Kokoro-82M) through [sherpa-onnx](https://k2-fsa.github.io/sherpa/onnx/tts/all/Chinese-English/kokoro-multi-lang-v1_0.html). The repository contains the finished film, with no voice model or recording of an operator. The panoramic still illustrates the field camera position. The timing chart uses [22 synthetic requests](macOS/tsjy/Trial002.json).
 - The authored training model uses an illustrative 7 + 2 + 1 ring. The small machine reference images supplied with the apps support photo matching and scene context. The original field videos, the side image containing a worker, drawing sheets, packet captures, private connection values and personal signing configuration are excluded. The public timing fixture uses synthetic data.
 - The public copy contains gateway and control protocol source for review. Start in an offline mode. Site commissioning, safety validation, engineering drawings, external relays and equipment authorization are outside the demonstration.
 - No blanket license is assigned to the project's source, original media or model assets in this snapshot. The following third-party materials retain their own notices.
@@ -22,7 +22,7 @@ The XREAL SDK, Unity editor, Android SDK and Apple developer tools are obtained 
 
 ## 中文说明
 
-介绍片的普通话旁白由 Kokoro v1.1-zh 在本机合成，配有中英文字幕。现场全景使用参考照片，时延统计使用 22 条合成示例记录。
+介绍片的英文旁白由 Kokoro v1.0 在本机合成，配有中英文字幕。现场全景使用参考照片，时延统计使用 22 条合成示例记录。
 
 影片采用离线模型、Mac 演示录屏、visionOS 模拟器、手势输入回放和接收端 Unity 渲染，配有双语字幕和原创器乐配乐。XREAL 短片在模型取片位模拟转头。示意环为 7 + 2 + 1 分块。片中设备位置和接触状态来自软件模拟，不能据此判断实际施工状态。
 

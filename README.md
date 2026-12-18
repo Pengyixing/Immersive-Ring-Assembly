@@ -6,7 +6,7 @@
 
 [![Play Inside the ring. Check the key segment at the crown and review a sample request.](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/)
 
-**[▶ Inside the ring · 2 min 57 s](https://pengyixing.github.io/Immersive-Ring-Assembly/)** · Mandarin narration · English and Chinese captions<br>
+**[▶ Inside the ring · 2 min 57 s](https://pengyixing.github.io/Immersive-Ring-Assembly/)** · English narration · English and Chinese captions<br>
 [Download MP4](docs/media/inside-the-ring.mp4) · [Bilingual transcript](docs/transcripts/inside-the-ring.md) · [English SRT](docs/transcripts/inside-the-ring.en.srt) · [Chinese SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
 
 Jump to [manual control at 0∶41](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=41), [XREAL at 1∶31](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=91), [axial alignment at 1∶55](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=115) or [trial review at 2∶08](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=128).

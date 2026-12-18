@@ -6,7 +6,7 @@
 
 [![点击播放介绍片，查看封顶块三轴对位和试验复盘](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)
 
-**[▶ 沉浸式管片拼装 · 2 分 57 秒](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)** · 普通话配音 · 中英双语字幕<br>
+**[▶ 沉浸式管片拼装 · 2 分 57 秒](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)** · 英文配音 · 中英双语字幕<br>
 [下载 MP4](docs/media/inside-the-ring.mp4) · [双语文稿](docs/transcripts/inside-the-ring.md) · [英文 SRT](docs/transcripts/inside-the-ring.en.srt) · [中文 SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
 
 跳到 [00∶41 手动控钳](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=41)、[01∶31 XREAL 同看](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=91)、[01∶55 K 块轴向对位](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=115) 或 [02∶08 试验复盘](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=128)。
