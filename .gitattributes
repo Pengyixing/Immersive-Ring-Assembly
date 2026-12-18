@@ -1,0 +1,11 @@
+*.bin binary
+*.bytes binary
+*.mlmodel binary
+*.mp4 binary
+*.usdz binary
+*.otf binary
+*.jpg binary
+*.png binary
+*.gif binary
+*.sh text eol=lf
+*.command text eol=lf
