@@ -1,6 +1,6 @@
-# Walkway
+# Alignment from the walkways · 走台对位
 
-[English](../../README.md) · [中文](../../README.zh-CN.md) · [MP4](../media/walkway.mp4)
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Watch](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=walkway) · [中文播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=walkway&lang=zh) · [MP4](../media/walkway.mp4)
 
 **00∶00**　Watch the trolley approach from behind the left rail.  
 站在左侧走台护栏后，观察运片小车进入取片区。

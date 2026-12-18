@@ -1,6 +1,6 @@
-# Cutaway
+# Full-ring cutaway · 整环剖面
 
-[English](../../README.md) · [中文](../../README.zh-CN.md) · [MP4](../media/cutaway.mp4)
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Watch](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=cutaway) · [中文播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=cutaway&lang=zh) · [MP4](../media/cutaway.mp4)
 
 **00∶00**　Bring one segment into the transfer bay.  
 把一片管片送入交接区。

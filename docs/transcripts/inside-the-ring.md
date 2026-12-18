@@ -4,7 +4,9 @@
 
 **02∶57** · English narration with English and Chinese captions. The time links open the film at the start of each passage.
 
-模型演示使用示意尺寸。片中的全景照片展示固定机位，XREAL 画面来自接收端的 Unity 渲染。复盘数据为合成示例。
+This transcript follows the published audio. The instructor in the film uses the read-only XREAL observer role. The full ring runs offline. The final example uses synthetic records. For unloaded field evidence, see [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0).
+
+下表忠实记录在播版本的旁白和字幕。片中教练使用 XREAL 的只读复核功能。全环模型离线运行，尺寸为示意。全景照片展示固定机位，XREAL 画面来自接收端 Unity 渲染，复盘数据为合成示例。现场空载试验见 [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0)。
 
 | Time | English narration | 中文字幕 |
 | --- | --- | --- |
@@ -52,7 +54,7 @@
 
 ## Reading the numbers
 
-- **Alignment in the model.** In the [paused frame](../images/panel.jpg), the key is at −1.434 m along the axis and its target is 0.000 m. The radius and rotation already match. The remaining 1.434 m comes from the training model. A single panorama cannot supply this measurement.
+- **Alignment in the model.** In the [paused frame](../images/panel.jpg), the key is at −1.434 m along the axis and its target is 0.000 m. The radius and rotation already match. The remaining 1.434 m comes from the offline ring model. A single panorama cannot supply this measurement.
 - **Request 08.** In the [synthetic log](../../macOS/tsjy/Trial002.json), the application reply took 95 ms. The median capture-to-software-display delay was 245 ms across 18 nearby frames. The two values describe separate processes. Adding them would not yield a mechanical response time. The request was accepted, but independent confirmation of the motion was unavailable.
 - **Trial review.** The chart orders 22 synthetic round trips by duration. The median is 75 ms. With the nearest-rank method, P95 is the 21st value, 95 ms. For comparisons, use equivalent trial conditions and report the sample count, timeouts and missing feedback separately.
 

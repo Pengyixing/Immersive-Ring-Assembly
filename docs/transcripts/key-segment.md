@@ -1,6 +1,6 @@
-# Key Segment
+# Axial insertion of the key segment · K 块轴向封顶
 
-[English](../../README.md) · [中文](../../README.zh-CN.md) · [MP4](../media/key-segment.mp4)
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Watch](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=key-segment) · [中文播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=key-segment&lang=zh) · [MP4](../media/key-segment.mp4)
 
 **00∶00**　B1 and B2 leave a narrow opening at the crown.  
 两块邻接块 B1、B2 就位后，拱顶预留封顶缺口。

@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Inside the ring · Immersive segment assembly</title>
-<meta name="description" content="Inside the ring. Explore 360° remote observation, gripper alignment, shared views and trial review. English narration with English and Chinese captions.">
+<title>Inside the ring · Spatial teleoperation prototype</title>
+<meta name="description" content="Full-ring spatial teleoperation prototype for tunnel segment assembly. Inspect three-axis alignment, gripper controls and independent XREAL views. Companion to the unloaded field trials in tsjy-6.0.">
 <meta property="og:image" content="https://pengyixing.github.io/Immersive-Ring-Assembly/images/walkway-panel.jpg">
 <link rel="icon" href="ring.svg">
-<link rel="stylesheet" href="screen.css">
-<script src="player.js?v=0798a8a0" defer></script>
+<link rel="stylesheet" href="screen.css?v=967c2c9c">
+<script src="player.js?v=f3039ace" defer></script>
 </head>
 <body>
 <header><div class="wrap bar">
- <a class="home" href="./"><img src="ring.svg" alt="" width="37" height="37">TSJY <span id="brand">Immersive assembly</span></a>
- <nav><button type="button" id="language" lang="zh-CN">中文</button><a id="repository" href="https://github.com/Pengyixing/Immersive-Ring-Assembly">GitHub <span aria-hidden="true">↗</span></a></nav>
+ <a class="home" href="./"><img src="ring.svg" alt="" width="37" height="37">TSJY <span id="brand">Spatial teleoperation</span></a>
+ <nav><a id="field" href="https://github.com/Pengyixing/tsjy-6.0">Field trials ↗</a><button type="button" id="language" lang="zh-CN">中文</button><a id="repository" href="https://github.com/Pengyixing/Immersive-Ring-Assembly">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 <main class="wrap">
- <div class="headline"><div><span class="eyebrow" id="label">Overview film</span><h1 id="title">Inside the ring</h1></div><a id="file" href="media/inside-the-ring.mp4?v=0798a8a0" download>↓ MP4</a></div>
+ <div class="headline"><div><span class="eyebrow" id="label">Offline full-ring prototype</span><h1 id="title">Inside the ring</h1></div><a id="file" href="media/inside-the-ring.mp4?v=0798a8a0" download>↓ MP4</a></div>
  <div class="layout">
   <div class="primary">
    <div class="screen">
@@ -25,15 +25,20 @@
     <button type="button" id="play" hidden aria-label="Play film"><svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 21 12 6 21Z" fill="currentColor"/></svg></button>
    </div>
    <p id="error" role="alert" hidden></p>
-   <div class="caption"><span id="source"></span><a id="srt" href="transcripts/inside-the-ring.en.srt?v=0798a8a0" download>↓ English SRT</a><a id="script" href="https://github.com/Pengyixing/Immersive-Ring-Assembly/blob/main/docs/transcripts/inside-the-ring.md">Transcript ↗</a></div>
-   <p id="summary">Can the key look aligned and still be 1.434 m short? Watch the three-axis check, follow the gripper and see how a synthetic trial separates command latency, video delay and motion feedback.</p>
+   <div class="caption"><span id="source"></span><a id="srt" href="transcripts/inside-the-ring.en.srt?v=0798a8a0" download>↓ English SRT</a><a id="zh-srt" href="transcripts/inside-the-ring.zh-CN.srt?v=0798a8a0" download>↓ Chinese SRT</a><a id="script" href="https://github.com/Pengyixing/Immersive-Ring-Assembly/blob/main/docs/transcripts/inside-the-ring.md">Transcript ↗</a></div>
+   <p id="summary">The key looks aligned from the front. Move to the side in the offline model and check the 1.434 m axial gap. An observer on XREAL can inspect the far joint while the operator watches the pin. The closing timing example uses synthetic data.</p>
    <div id="markers" role="group" aria-label="Chapters"></div>
   </div>
   <aside><h2 id="browse">Film library</h2><div id="list"></div></aside>
  </div>
  <noscript><p><a href="media/cutaway.mp4">Cutaway</a> · <a href="media/walkway.mp4">Walkway</a> · <a href="media/manual-control.mp4">Manual</a> · <a href="media/free-view.mp4">Free view</a> · <a href="media/key-segment.mp4">Key segment</a> · <a href="media/shared-view.mp4">XREAL</a></p></noscript>
+ <section class="projects">
+  <div><h2 id="site-label">01  /  Unloaded field trials</h2><p id="site-text">One fixed camera and permission for unloaded motion only.</p><a href="https://github.com/Pengyixing/tsjy-6.0" target="_blank" rel="noopener">tsjy-6.0 ↗</a></div>
+  <div><h2 id="model-label">02  /  Offline prototype</h2><p id="model-text">Inspect a joint and control the gripper in a ten-segment model.</p><a id="model-link" href="https://github.com/Pengyixing/Immersive-Ring-Assembly">Explore the model ↗</a></div>
+  <div><h2 id="next-label">03  /  Future synchronization</h2><p id="next-text">Loaded operation needs authorization, calibration and independent feedback.</p><a id="next-link" href="https://github.com/Pengyixing/Immersive-Ring-Assembly#what-would-live-synchronization-require">Verification scope ↗</a></div>
+ </section>
  <section class="stills"><h2 id="stills">From the simulator</h2><div id="photos"></div></section>
 </main>
-<footer><div class="wrap" id="credit">Training simulation · Synthetic trial data · AI English narration in the overview</div></footer>
+<footer><div class="wrap" id="credit">Offline spatial teleoperation prototype · Companion to tsjy-6.0 · Original music and AI English narration</div></footer>
 </body>
 </html>

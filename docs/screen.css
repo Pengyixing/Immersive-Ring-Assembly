@@ -7,3 +7,16 @@ h2{font-size:1.17rem;font-weight:600;letter-spacing:-.012em}aside h2{margin:0 0 
 .stills{border-top:1px solid var(--line);margin:40px auto;padding-top:26px}#photos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:18px}figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}figcaption{font-size:.95rem;margin-top:12px;color:#c6d3d8}footer{color:var(--fog);border-top:1px solid var(--line);padding:21px 0 32px;letter-spacing:0}
 @media(max-width:960px){.layout{grid-template-columns:100%}#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}.headline{padding:23px 0 19px}.home span{display:none}.bar{min-height:60px}}
 @media(max-width:610px){.wrap{width:91%}.bar,nav{gap:14px}.home img{width:30px}.home{font-size:1rem;gap:8px}#file{padding:7px 10px;font-size:11px}h1{font-size:2rem}.eyebrow{font-size:10px}.caption{font-size:11px}.headline{gap:8px}#list,#photos{grid-template-columns:1fr}.clip{padding:10px 8px}#markers button{font-size:12px;padding:6px 9px}#language{padding:4px 11px}.screen{border-radius:6px}.clip strong{font-size:1rem}.home{letter-spacing:.025em}}
+
+#field,.projects a{color:var(--mint)}
+#field:hover,.projects a:hover,.caption a:hover{text-decoration:underline}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,50px);margin:42px 0}
+.projects div{border-top:2px solid var(--line);padding-top:17px;display:flex;flex-direction:column;align-items:flex-start}
+.projects div:nth-child(2){border-color:var(--mint)}
+.projects div:last-child{border-top-style:dashed}
+.projects h2{font-size:1rem;letter-spacing:.005em}
+.projects p{font-size:.97rem;color:#c7d3d7;line-height:1.62;margin:10px 0 14px}
+.projects a{font-size:.9rem;margin-top:auto}
+@media(max-width:800px){.projects{grid-template-columns:1fr;gap:22px}.projects p{margin:6px 0}.projects{margin:26px 0}}
+@media(max-width:520px){nav{font-size:.82rem;gap:12px}.bar{gap:6px}.home{font-size:.94rem;gap:5px}.home img{width:25px}#language{padding:5px 8px}#source{width:100%}.caption{gap:8px 12px}}
+@media(max-width:375px){nav{font-size:.75rem;gap:7px}.home img{width:22px}h1{font-size:1.65rem}#language{padding:4px 6px}}

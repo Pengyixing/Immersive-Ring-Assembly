@@ -10,31 +10,31 @@ function asset(id,ext){
 }
 const catalog = [
  ['inside-the-ring',177,'Inside the ring','沉浸式管片拼装','macOS · visionOS · XREAL',
- 'Can the key look aligned and still be 1.434 m short? Watch the three-axis check, follow the gripper and see how a synthetic trial separates command latency, video delay and motion feedback.',
- '正面看似对齐，为什么还差 1.434 米？从模型三轴对位、手柄震动到 XREAL 独立同看，跟随举重钳完成一环。最后用一条合成记录，分清指令回执、画面延迟和动作反馈。'],
- ['cutaway',54,'The ring in cutaway','剖面看一环','macOS',
+ 'The key looks aligned from the front. Move to the side in the offline model and check the 1.434 m axial gap. An observer on XREAL can inspect the far joint while the operator watches the pin. The closing timing example uses synthetic data.',
+ '固定机位看不到钳头背后的拼缝。进入离线模型，绕到侧面核对还差的 1.434 米。操作员盯住锁销，XREAL 复核员同时检查远侧拼缝。片尾时序示例使用合成数据。'],
+ ['cutaway',54,'Full-ring cutaway','整环剖面','macOS',
  'Track one segment at a time from the overhead hoist to the trolley. The ring diagram shows the occupied seats and the shrinking opening at the crown.',
  '沿剖面追踪吊机卸片和小车送片。环位图记录已装块位，拱顶的缺口逐片缩小。'],
- ['walkway',36,'Walkway alignment','走台观察与对位','visionOS',
+ ['walkway',36,'Walkway alignment','走台对位','visionOS',
  'Compare the left and right walkways. A change in viewpoint reveals the joint while the axial, radial and angular readouts stay in the same model coordinates.',
  '在左右走台之间切换，观察取片和回转。站位改变后，轴向、半径、回转读数仍采用同一套模型坐标。'],
- ['manual-control',41,'Hands and gripper','双手与举重钳','visionOS',
+ ['manual-control',41,'Manual gripper control','手动控钳','visionOS',
  'Replayed hand inputs show a manual approach to A1, followed by a separate automatic demo in which the left hand moves and the right hand pauses playback.',
  '前半段用手势输入回放演示自由操钳、接近 A1 和对孔。后半段切入自动演示，左手移动观察位置，右手控制暂停与继续。'],
- ['free-view',29,'Move during playback','演示中自由漫游','visionOS',
+ ['free-view',29,'Free movement','自由漫游','visionOS',
  'Approach the pin, orbit the gripper and look up at the crown. Moving the observer leaves the assembly timeline free to continue.',
  '靠近锁销，绕钳检查，再抬头观察封顶。演示会在换站和漫游时继续播放。'],
- ['key-segment',27,'The final K segment','K 块封顶','macOS',
+ ['key-segment',27,'Key insertion','K 块封顶','macOS',
  'Look for the K marking. The narrow key travels on its own, rotates toward the crown and slides axially between the two adjacent segments.',
  '找到带 K 标记的封顶块。它独立进场，转到拱顶，再沿隧道轴向嵌入两片邻接块之间。'],
- ['shared-view',24,'Same station, separate views','同一站位，独立转头','XREAL · Unity',
- 'The viewer renderer switches between Native, Wide and Overview at a fixed station. A simulated head turn then looks along both railings. This clip shows the renderer output, not footage through the lenses.',
- '固定取片位，依次切换原生、广角、全览。随后模拟同看者左右转头，观察两侧栏杆。画面由接收端 Unity 渲染，未通过镜片实拍。']
+ ['shared-view',24,'Independent views','协同复核','XREAL · Unity',
+ 'A read-only observer checks both sides from the operator’s station. Compare Native, Wide and Overview. The Unity receiver simulates the head turn.',
+ '复核员在操作员的同一站位独立转头，查看两侧走台。比较原生、广角、全览三档取景。转头画面由只读接收端在 Unity 中模拟。']
 ];
 const chapters=[
- [5,'Three axes','三轴偏差'],[20,'360° view','现场全景'],[41,'Gripper','手动控钳'],
- [59,'Haptics','震动提示'],[67,'Pause','暂停检查'],[91,'XREAL','独立同看'],
- [108,'The key','K 块封顶'],[115,'Axial gap','轴向差值'],[128,'Review','试验复盘'],[156,'P95','时延统计']
+ [5,'Three axes','三轴偏差'],[20,'Fixed camera','固定机位'],[41,'Gripper','手动控钳'],
+ [59,'Haptics','震动提示'],[67,'Inspect the pin','锁销复核'],[91,'Two viewpoints','协同复核'],
+ [108,'The key','K 块封顶'],[115,'Axial gap','轴向差值'],[128,'Synthetic example','合成示例'],[156,'Timing chart','时延图表']
 ];
 const gallery=[['walkway-panel','A1 from the left walkway','从左侧走台观察 A1'],['sense','Gripper mode and the alignment target','控钳模式与对位目标'],['complete','Ten seated segments with the key at the crown','十片合环，K 块位于拱顶']];
 let lang='en', index=-1;
@@ -57,13 +57,25 @@ function mark(){
 }
 function localize(){
  document.documentElement.lang=tr('en','zh-CN');
- byId('brand').textContent=tr('Immersive assembly','沉浸式拼装');
+ byId('brand').textContent=tr('Spatial teleoperation','全环空间管控');
+ byId('field').textContent=tr('Field trials ↗','现场试验 ↗');
+ byId('site-label').textContent=tr('01  /  Unloaded field trials','01  /  现场空载试验');
+ byId('site-text').textContent=tr('One camera faced the machine. The site authorized unloaded motion only. See the Mac gateway and PLC evidence in the companion project.', '现场只有一个正面全景机位，试验只允许空载操作。Mac 网关与 PLC 联调记录见前序项目。');
+ byId('model-label').textContent=tr('02  /  Offline prototype','02  /  离线全环原型');
+ byId('model-text').textContent=tr('Move around the gripper, compare axial, radial and angular offsets, then install all ten segments. A second viewer can turn independently.', '绕到钳头侧面，比较轴向、半径和回转差值，逐片完成十块合环。复核员可独立转头。');
+ byId('model-link').textContent=tr('Explore the model ↗','查看模型与控钳方式 ↗');
+ byId('model-link').href=repo+tr('','/blob/main/README.zh-CN.md');
+ byId('next-label').textContent=tr('03  /  Future synchronization','03  /  真机同步目标');
+ byId('next-text').textContent=tr('Live assembly would require permission to carry a load, calibrated clearance and independent machine pose and load feedback.', '带载合环仍需现场授权、净空标定及独立的真机位姿和载荷反馈。离线确认无法证明机械到位。');
+ byId('next-link').textContent=tr('Verification scope ↗','查看验证边界 ↗');
+ byId('next-link').href=repo+tr('#what-would-live-synchronization-require','/blob/main/README.zh-CN.md#走向真机控态同步还缺什么');
+ document.querySelector('meta[name="description"]').content=tr('Full-ring spatial teleoperation prototype for tunnel segment assembly. Inspect three-axis alignment, gripper controls and independent XREAL views. Companion to the unloaded field trials in tsjy-6.0.','沉浸式管片拼装的离线全环空间管控原型。绕行检查拼缝、三轴控钳、XREAL 只读协同复核，衔接 tsjy-6.0 现场空载试验。');
  byId('language').textContent=tr('中文','English');
  byId('language').lang=tr('zh-CN','en');
  byId('repository').href=repo+tr('','/blob/main/README.zh-CN.md');
  byId('browse').textContent=tr('Film library','视频目录');
  byId('stills').textContent=tr('From the visionOS simulator','visionOS 模拟器画面');
- byId('credit').textContent=tr('Training model · Synthetic trial data · Original score · AI English narration in the overview','模拟训练 · 复盘数据为合成示例 · 原创配乐 · 介绍片采用 AI 英文配音');
+ byId('credit').textContent=tr('Offline spatial teleoperation prototype · Companion to tsjy-6.0 · Original music and AI English narration','全环空间管控原型 · 离线运行 · 现场空载试验见 tsjy-6.0 · 原创配乐与 AI 英文旁白');
  byId('script').textContent=tr('Transcript ↗','双语文稿 ↗');
  byId('markers').setAttribute('aria-label',tr('Chapters','介绍片章节'));
  byId('error').textContent=tr('Unable to play here. Try the MP4 link above.','播放失败，请尝试上方的 MP4 链接。');
@@ -94,13 +106,16 @@ function load(i,run=false){
  const [id,len,e,c,platform,about,aboutCN]=catalog[i];
  const text=tr(e,c);
  byId('title').textContent=text;
- document.title=text+' · TSJY';
- byId('label').textContent=(i===0?tr('Overview film','介绍片'):tr('Short film','短片'))+'   /   '+time(len);
+ document.title=text+tr(' · Spatial teleoperation prototype',' · 全环空间管控原型');
+ byId('label').textContent=(i===0?tr('Offline full-ring prototype','离线全环原型'):tr('Short film','短片'))+'   /   '+time(len);
  byId('summary').textContent=tr(about,aboutCN);
  byId('source').textContent=i===0?tr('English audio · EN + 中文 captions','英文配音 · 中英双语字幕'):platform+'   /   '+tr('EN + 中文','中英双语');
  byId('srt').hidden=i!==0;
  byId('srt').href='transcripts/inside-the-ring.en.srt'+(location.protocol==='file:'?'':'?v='+revision);
  byId('srt').textContent=tr('↓ English SRT','↓ 英文字幕');
+ byId('zh-srt').hidden=i!==0;
+ byId('zh-srt').href='transcripts/inside-the-ring.zh-CN.srt'+(location.protocol==='file:'?'':'?v='+revision);
+ byId('zh-srt').textContent=tr('↓ Chinese SRT','↓ 中文字幕');
  byId('file').href=asset(id,'mp4');
  byId('script').href=repo+'/blob/main/docs/transcripts/'+id+'.md';
  start.setAttribute('aria-label',tr('Play ','播放')+text);

@@ -1,6 +1,6 @@
-# Manual Control
+# Manual gripper control · 手动控钳
 
-[English](../../README.md) · [中文](../../README.zh-CN.md) · [MP4](../media/manual-control.mp4)
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Watch](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=manual-control) · [中文播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=manual-control&lang=zh) · [MP4](../media/manual-control.mp4)
 
 **00∶00**　Move the gripper along the tunnel axis. Match the cyan outline.  
 沿隧道轴向平移举重钳，向青色目标轮廓靠近。

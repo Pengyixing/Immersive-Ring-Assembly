@@ -1,6 +1,6 @@
-# Free View
+# Changing viewpoint during assembly · 拼装中自由漫游
 
-[English](../../README.md) · [中文](../../README.zh-CN.md) · [MP4](../media/free-view.mp4)
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Watch](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=free-view) · [中文播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=free-view&lang=zh) · [MP4](../media/free-view.mp4)
 
 **00∶00**　Move in from the observation panel during playback.  
 演示不中断，用观察面板靠近取片区。

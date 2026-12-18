@@ -1,6 +1,6 @@
-# Shared View
+# Independent inspection from one station · 同站位协同复核
 
-[English](../../README.md) · [中文](../../README.zh-CN.md) · [MP4](../media/shared-view.mp4)
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Watch](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=shared-view) · [中文播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?film=shared-view&lang=zh) · [MP4](../media/shared-view.mp4)
 
 **00∶00**　Native view at the pickup station.  
 原生视野，观察取片位置。
