@@ -3,10 +3,15 @@ const repo = 'https://github.com/Pengyixing/Immersive-Ring-Assembly';
 const byId = id => document.getElementById(id);
 const video = byId('film');
 const start = byId('play');
+const revision = '95eac402';
+function asset(id,ext){
+ const path=(ext==='jpg'?'images/':'media/')+id+'.'+ext;
+ return id==='inside-the-ring' && location.protocol!=='file:' ? path+'?v='+revision : path;
+}
 const catalog = [
  ['inside-the-ring',177,'Inside the ring','沉浸式管片拼装','macOS · visionOS · XREAL',
- 'See how a single segment reaches the gripper, switch between the two walkways, then watch the K segment close the last gap. The XREAL viewer can look away while the operator stays focused on the joint.',
- '从小车送片、举重钳对孔到 K 块封顶。换到两侧走台看拼缝，再从 XREAL 的独立视角看看同一取片位。'],
+ 'Can the key look aligned and still be 1.434 m short? Watch the three-axis check, follow the gripper and see how a synthetic trial separates command latency, video delay and motion feedback.',
+ '正面看似对齐，为什么还差 1.434 米？从模型三轴对位、手柄震动到 XREAL 独立同看，跟随举重钳完成一环。最后用一条合成记录，分清指令回执、画面延迟和动作反馈。'],
  ['cutaway',54,'The ring in cutaway','剖面看一环','macOS',
  'Track one segment at a time from the overhead hoist to the trolley. The ring diagram shows the occupied seats and the shrinking opening at the crown.',
  '沿剖面追踪吊机卸片和小车送片。环位图记录已装块位，拱顶的缺口逐片缩小。'],
@@ -26,14 +31,18 @@ const catalog = [
  'The viewer renderer switches between Native, Wide and Overview at a fixed station. A simulated head turn then looks along both railings. This clip shows the renderer output, not footage through the lenses.',
  '固定取片位，依次切换原生、广角、全览。随后模拟同看者左右转头，观察两侧栏杆。画面由接收端 Unity 渲染，未通过镜片实拍。']
 ];
-const chapters=[[6,'Delivery','单片配送'],[22,'Walkway','走台'],[41,'Pickup','取片'],[58,'Gestures','手势'],[79,'Side seats','侧块'],[116,'XREAL','同看'],[140,'Key','封顶'],[167,'Closure','合环']];
+const chapters=[
+ [5,'Three axes','三轴偏差'],[20,'360° view','现场全景'],[41,'Gripper','手动控钳'],
+ [59,'Haptics','震动提示'],[67,'Pause','暂停检查'],[91,'XREAL','独立同看'],
+ [108,'The key','K 块封顶'],[115,'Axial gap','轴向差值'],[128,'Review','试验复盘'],[156,'P95','时延统计']
+];
 const gallery=[['walkway-panel','A1 from the left walkway','从左侧走台观察 A1'],['sense','Gripper mode and the alignment target','控钳模式与对位目标'],['complete','Ten seated segments with the key at the crown','十片合环，K 块位于拱顶']];
 let lang='en', index=-1;
 const zh=()=>lang==='zh';
 const tr=(e,c)=>zh()?c:e;
 const time=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
 const el=(tag,txt)=>{const item=document.createElement(tag);if(txt)item.textContent=txt;return item};
-const image=(id,alt)=>{const im=el('img');im.src='images/'+id+'.jpg';im.alt=alt;return im};
+const image=(id,alt)=>{const im=el('img');im.src=asset(id,'jpg');im.alt=alt;return im};
 function jump(t){
  function seek(){video.currentTime=t;play()}
  if(video.readyState>=1)seek();else video.addEventListener('loadedmetadata',seek,{once:true});
@@ -54,7 +63,7 @@ function localize(){
  byId('repository').href=repo+tr('','/blob/main/README.zh-CN.md');
  byId('browse').textContent=tr('Film library','视频目录');
  byId('stills').textContent=tr('From the visionOS simulator','visionOS 模拟器画面');
- byId('credit').textContent=tr('Offline training model · Illustrative geometry · Bilingual captions and original music','离线训练模型 · 示意几何 · 中英双语字幕与原创配乐');
+ byId('credit').textContent=tr('Training model · Synthetic trial data · Original score · Mandarin AI narration in the overview','模拟训练 · 复盘数据为合成示例 · 原创配乐 · 介绍片采用 AI 普通话配音');
  byId('script').textContent=tr('Transcript ↗','双语文稿 ↗');
  byId('markers').setAttribute('aria-label',tr('Chapters','介绍片章节'));
  byId('error').textContent=tr('Unable to play here. Try the MP4 link above.','播放失败，请尝试上方的 MP4 链接。');
@@ -88,14 +97,16 @@ function load(i,run=false){
  document.title=text+' · TSJY';
  byId('label').textContent=(i===0?tr('Overview film','介绍片'):tr('Short film','短片'))+'   /   '+time(len);
  byId('summary').textContent=tr(about,aboutCN);
- byId('source').textContent=platform+'   /   '+tr('EN + 中文','中英双语');
- byId('file').href='media/'+id+'.mp4';
+ byId('source').textContent=i===0?tr('Mandarin audio · EN + 中文 captions','普通话配音 · 中英双语字幕'):platform+'   /   '+tr('EN + 中文','中英双语');
+ byId('srt').hidden=i!==0;
+ byId('srt').textContent=tr('↓ English SRT','↓ 英文字幕');
+ byId('file').href=asset(id,'mp4');
  byId('script').href=repo+'/blob/main/docs/transcripts/'+id+'.md';
  start.setAttribute('aria-label',tr('Play ','播放')+text);
  if(changed){
-  if(video.getAttribute('src')!=='media/'+id+'.mp4'){
-   video.pause();video.poster='images/'+id+'.jpg';
-   video.src='media/'+id+'.mp4';video.load();
+  if(video.getAttribute('src')!==asset(id,'mp4')){
+   video.pause();video.poster=asset(id,'jpg');
+   video.src=asset(id,'mp4');video.load();
   }
   byId('error').hidden=!video.error;
   start.hidden=false;

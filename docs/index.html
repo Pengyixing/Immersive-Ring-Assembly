@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Inside the ring · Immersive segment assembly</title>
-<meta name="description" content="Watch tunnel lining segments move from the trolley to the crown. Seven bilingual films from macOS, visionOS and the XREAL viewer.">
+<meta name="description" content="Inside the ring. Explore 360° remote observation, gripper alignment, shared views and trial review. Mandarin narration with English and Chinese captions.">
 <meta property="og:image" content="https://pengyixing.github.io/Immersive-Ring-Assembly/images/walkway-panel.jpg">
 <link rel="icon" href="ring.svg">
 <link rel="stylesheet" href="screen.css">
-<script src="player.js" defer></script>
+<script src="player.js?v=95eac402" defer></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -21,12 +21,12 @@
  <div class="layout">
   <div class="primary">
    <div class="screen">
-    <video id="film" controls preload="metadata" playsinline poster="images/inside-the-ring.jpg" aria-labelledby="title" src="media/inside-the-ring.mp4"></video>
+    <video id="film" controls preload="metadata" playsinline poster="images/inside-the-ring.jpg?v=95eac402" aria-labelledby="title" src="media/inside-the-ring.mp4?v=95eac402"></video>
     <button type="button" id="play" hidden aria-label="Play film"><svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 21 12 6 21Z" fill="currentColor"/></svg></button>
    </div>
    <p id="error" role="alert" hidden></p>
-   <div class="caption"><span id="source"></span><a id="script" href="https://github.com/Pengyixing/Immersive-Ring-Assembly/blob/main/docs/transcripts/inside-the-ring.md">Transcript ↗</a></div>
-   <p id="summary">Follow a tunnel lining segment from the trolley to the ring, then watch the key slide into the crown.</p>
+   <div class="caption"><span id="source"></span><a id="srt" href="transcripts/inside-the-ring.en.srt" download>↓ English SRT</a><a id="script" href="https://github.com/Pengyixing/Immersive-Ring-Assembly/blob/main/docs/transcripts/inside-the-ring.md">Transcript ↗</a></div>
+   <p id="summary">Can the key look aligned and still be 1.434 m short? Watch the three-axis check, follow the gripper and see how a synthetic trial separates command latency, video delay and motion feedback.</p>
    <div id="markers" role="group" aria-label="Chapters"></div>
   </div>
   <aside><h2 id="browse">Film library</h2><div id="list"></div></aside>
@@ -34,6 +34,6 @@
  <noscript><p><a href="media/cutaway.mp4">Cutaway</a> · <a href="media/walkway.mp4">Walkway</a> · <a href="media/manual-control.mp4">Manual</a> · <a href="media/free-view.mp4">Free view</a> · <a href="media/key-segment.mp4">Key segment</a> · <a href="media/shared-view.mp4">XREAL</a></p></noscript>
  <section class="stills"><h2 id="stills">From the simulator</h2><div id="photos"></div></section>
 </main>
-<footer><div class="wrap" id="credit">Offline demonstration • Model dimensions are illustrative.</div></footer>
+<footer><div class="wrap" id="credit">Training simulation · Synthetic trial data · Mandarin AI narration in the overview</div></footer>
 </body>
 </html>

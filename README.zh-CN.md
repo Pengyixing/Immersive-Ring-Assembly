@@ -2,15 +2,18 @@
 
 [English](README.md) · [在线播放](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh) · [运行三端](#运行三端) · [构建与验证](BUILD.md#中文构建说明)
 
-站在隧道左侧走台，看小车把一片管片送到举重钳下方。靠近中心孔检查对位，再转到侧面看拼缝，直到最后的 K 块沿轴向嵌入拱顶。佩戴 XREAL 的同看者与操作员共享站位，可以转头观察另一侧。
+**正面看，封顶块似乎已经对齐。沿隧道轴向还差多少？** 从这个问题出发，跟着举重钳完成取片、回转和封顶，再用一条模拟回转记录，分清指令回执、画面延迟和机械动作反馈。
 
-[![点击播放介绍片，查看举重钳接近管片的过程](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)
+[![点击播放介绍片，查看封顶块三轴对位和试验复盘](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)
 
-**[▶ 介绍片《沉浸式管片拼装》· 2 分 57 秒](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)**　[MP4 原片](docs/media/inside-the-ring.mp4) · [双语文稿](docs/transcripts/inside-the-ring.md)
+**[▶ 沉浸式管片拼装 · 2 分 57 秒](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)** · 普通话配音 · 中英双语字幕<br>
+[下载 MP4](docs/media/inside-the-ring.mp4) · [双语文稿](docs/transcripts/inside-the-ring.md) · [英文 SRT](docs/transcripts/inside-the-ring.en.srt) · [中文 SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
 
-从 [00∶41 手动取片](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=41)、[01∶56 XREAL 同看](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=116) 或 [02∶20 K 块封顶](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=140) 开始看。
+跳到 [00∶41 手动控钳](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=41)、[01∶31 XREAL 同看](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=91)、[01∶55 K 块轴向对位](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=115) 或 [02∶08 试验复盘](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=128)。
 
-影片使用 Mac 沙盘画面、visionOS 模拟器录屏、手势输入回放和 XREAL 接收端的 Unity 渲染。画面左上角标注当前工序，右上角标注来源，底部有中英双语字幕。各段展示的都是离线模拟过程。
+在固定机位的全景画面里，操作员可以转头观察。进入训练模型后，还能换到拼缝侧面、核对三轴差值，或让同事从相同站位独立检查另一侧。影片采用现场参考照片、Mac 沙盘、visionOS 模拟器和手势回放，以及 XREAL 接收端的 Unity 渲染。
+
+**怎样评价一次操作**　模型里的偏差帮助学员发现哪一步开始偏离目标。对远程试验，Mac 可记录请求、回执和反馈，并汇总超时次数与往返时延的中位数、P95。片中[复盘示例](docs/transcripts/inside-the-ring.md)使用合成数据，网关接收指令后仍需独立核实机械动作。
 
 ## 六段短片
 

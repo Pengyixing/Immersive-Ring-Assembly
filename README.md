@@ -2,15 +2,20 @@
 
 [简体中文](README.zh-CN.md) · [Watch the film](https://pengyixing.github.io/Immersive-Ring-Assembly/) · [Run the apps](#run-the-apps) · [Build and test](BUILD.md)
 
-**A tunnel lining ring, seen from the operator’s walkway.** Pick up a segment, move around the gripper to check its position and guide the final wedge into the crown. An observer wearing XREAL glasses can stand at the same virtual position and look in a different direction.
+**The key looks aligned from the front. How far is it from its seat?** Follow a segment from pickup to the crown, then examine a sample rotation request to separate command latency, video delay and evidence of motion.
 
-[![Play Inside the ring. The gripper approaches the pickup target in the visionOS simulator.](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/)
+[![Play Inside the ring. Check the key segment at the crown and review a sample request.](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/)
 
-**[▶ Inside the ring · 2 min 57 s](https://pengyixing.github.io/Immersive-Ring-Assembly/)**　[MP4](docs/media/inside-the-ring.mp4) · [English and Chinese transcript](docs/transcripts/inside-the-ring.md)
+**[▶ Inside the ring · 2 min 57 s](https://pengyixing.github.io/Immersive-Ring-Assembly/)** · Mandarin narration · English and Chinese captions<br>
+[Download MP4](docs/media/inside-the-ring.mp4) · [Bilingual transcript](docs/transcripts/inside-the-ring.md) · [English SRT](docs/transcripts/inside-the-ring.en.srt) · [Chinese SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
 
-Jump to [manual pickup at 0∶41](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=41), [XREAL at 1∶56](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=116) or [key insertion at 2∶20](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=140).
+Jump to [manual control at 0∶41](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=41), [XREAL at 1∶31](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=91), [axial alignment at 1∶55](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=115) or [trial review at 2∶08](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=128).
 
-The film combines macOS cutaway views, visionOS simulator recordings, gesture input replays and a Unity rendering of the XREAL receiver. English and Chinese captions identify the action. The app interface is in Chinese.
+Turn your head to look around a fixed panoramic camera. In the training model, move to the side of a joint, compare three axes or ask an observer to inspect the other side independently. The film uses a reference panorama, macOS cutaways, visionOS simulator and input replays, and a Unity rendering of the XREAL receiver.
+
+**How to evaluate a move**
+
+The model shows trainees where their alignment drifted. For remote trials, the Mac logs requests, replies and feedback, then summarizes timeouts and median and 95th-percentile round trips. The [review example](docs/transcripts/inside-the-ring.md) uses synthetic data. A gateway acknowledgement alone cannot establish that the machine reached its target.
 
 ## Six short demonstrations
 
