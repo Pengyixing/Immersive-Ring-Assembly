@@ -1,0 +1,10 @@
+{
+  "mode": "calibration",
+  "videoFile": "panorama.mp4",
+  "videoEndpoint": "",
+  "videoToken": "",
+  "projection": "equirectangular",
+  "yawOffset": 0,
+  "showStatus": true,
+  "maxPacketBytes": 8388608
+}

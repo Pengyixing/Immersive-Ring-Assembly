@@ -1,0 +1,5 @@
+{
+  "name": "BeamViewer.Runtime",
+  "references": ["Unity.InputSystem", "Unity.XR.XREAL", "Unity.ugui"],
+  "autoReferenced": true
+}

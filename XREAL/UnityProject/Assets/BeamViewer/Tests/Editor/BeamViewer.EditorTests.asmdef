@@ -1,0 +1,6 @@
+{
+  "name": "BeamViewer.EditorTests",
+  "references": ["BeamViewer.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

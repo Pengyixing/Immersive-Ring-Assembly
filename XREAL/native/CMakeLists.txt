@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22)
+project(beamdecoder LANGUAGES CXX)
+add_library(beamdecoder SHARED beamdecoder.cpp)
+target_compile_features(beamdecoder PRIVATE cxx_std_17)
+target_compile_options(beamdecoder PRIVATE -Wall -Wextra -Werror)
+target_link_libraries(beamdecoder GLESv3 log)

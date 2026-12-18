@@ -1,0 +1,12 @@
+<linker>
+  <assembly fullname="BeamViewer.Runtime">
+    <type fullname="BeamViewer.ViewerConfig" preserve="all" />
+    <type fullname="BeamViewer.VideoConfiguration" preserve="all" />
+    <type fullname="BeamViewer.VideoFrameHeader" preserve="all" />
+    <type fullname="BeamViewer.ObserverMonitoring" preserve="all" />
+    <type fullname="BeamViewer.ObserverSnapshot" preserve="all" />
+    <type fullname="BeamViewer.ObserverMessage" preserve="all" />
+    <type fullname="BeamViewer.SharedPose" preserve="all"/>
+    <type fullname="BeamViewer.SitePart" preserve="all"/>
+  </assembly>
+</linker>
