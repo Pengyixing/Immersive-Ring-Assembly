@@ -1,0 +1,9 @@
+PanoramaRange is a fixed-size Core ML conversion of DA360 Small for 1036 x 518 panoramas.
+Authors: Hualie Jiang et al., Insta360 Research.
+Paper: https://arxiv.org/abs/2512.22819
+Weights: https://huggingface.co/hljiang/DA360 (Apache-2.0, see DepthAnything-License.txt).
+Model revision b3bebecef1237c088b66034f5033ef628de5dc0a, DA360_small.pth.
+Architecture: https://github.com/Insta360-Research-Team/DA360
+Revision a0e9d33d9bcfabd6842b255e4ce0ba728db52853, MIT, see DA360-MIT.txt.
+TSJY modifications: precomputed positional embeddings, equivalent circular padding by concatenation,
+RGB normalization in the graph, half-precision weights, single-channel relative inverse-range output.

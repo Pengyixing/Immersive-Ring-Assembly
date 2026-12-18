@@ -1,0 +1,168 @@
+{
+  "grip": 7.5,
+  "release": 21.4,
+  "keys": [
+    {
+      "time": 0,
+      "reach": 0.1,
+      "lift": 0,
+      "angle": 0,
+      "cart": 4.22,
+      "title": "底部待取",
+      "note": "举重钳在六点方向，弧形管片由轨道小车承托。"
+    },
+    {
+      "time": 1.5,
+      "reach": 0.1,
+      "lift": 1.2,
+      "angle": 0,
+      "cart": 4.22,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 3.6,
+      "reach": 0.1,
+      "lift": 1.2,
+      "angle": 0,
+      "cart": 2.12,
+      "title": "轨道送片",
+      "note": "小车把管片送进取片区，内弧和扣头孔朝上。"
+    },
+    {
+      "time": 5.5,
+      "reach": 1.55,
+      "lift": 1.2,
+      "angle": 0,
+      "cart": 2.12,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 6.7,
+      "reach": 1.55,
+      "lift": 0.94,
+      "angle": 0,
+      "cart": 2.12,
+      "title": "扣头对位",
+      "note": "扣头与管片中心孔对齐，管片仍在车上。"
+    },
+    {
+      "time": 7.5,
+      "reach": 1.55,
+      "lift": 0.94,
+      "angle": 0,
+      "cart": 2.12,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 8.8,
+      "reach": 1.55,
+      "lift": 1.2,
+      "angle": 0,
+      "cart": 2.12,
+      "title": "夹取提离",
+      "note": "管片随举重钳抬起，与小车托座分离。"
+    },
+    {
+      "time": 11.4,
+      "reach": 0.1,
+      "lift": 1.2,
+      "angle": 0,
+      "cart": 4.22,
+      "title": "空车退出",
+      "note": "小车退回，滑架带片收回至回转平面。"
+    },
+    {
+      "time": 14.7,
+      "reach": 0.1,
+      "lift": 1.2,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "带片回转",
+      "note": "回转架、滑架和管片一起转到示例安装方位。"
+    },
+    {
+      "time": 17.0,
+      "reach": 0.1,
+      "lift": 0,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "径向展开",
+      "note": "管片在待装环前方展开，外弧与邻片齐平。"
+    },
+    {
+      "time": 19.1,
+      "reach": 1.4,
+      "lift": 0,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 20.3,
+      "reach": 1.55,
+      "lift": 0,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "轴向就位",
+      "note": "滑架沿隧道轴线推进，管片落到预留块位。"
+    },
+    {
+      "time": 21.4,
+      "reach": 1.55,
+      "lift": 0,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 22.5,
+      "reach": 1.55,
+      "lift": 0.39,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "固定交接",
+      "note": "连接件出现，管片由环体支承，举重钳脱开。"
+    },
+    {
+      "time": 23.6,
+      "reach": 1.55,
+      "lift": 1.2,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 25.5,
+      "reach": 0.1,
+      "lift": 1.2,
+      "angle": -65,
+      "cart": 4.22,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 28.0,
+      "reach": 0.1,
+      "lift": 1.2,
+      "angle": 0,
+      "cart": 4.22,
+      "title": "",
+      "note": ""
+    },
+    {
+      "time": 29.6,
+      "reach": 0.1,
+      "lift": 0,
+      "angle": 0,
+      "cart": 4.22,
+      "title": "空钳回位",
+      "note": "本片留在环上，空钳回到底部。可重新演示本片。"
+    }
+  ]
+}
