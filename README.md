@@ -6,14 +6,14 @@
 
 At the trial site, a fixed panoramic camera looked straight at the erector. The gripper could hide the joint, and the site authorized only unloaded motion. [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0) documents those field trials, the Mac gateway and the two digital shadows that track video and PLC state separately.
 
-This **offline spatial teleoperation prototype** takes the next step in the model. An operator on Vision Pro can carry a segment, move around it and close a ten-piece ring. A second person on XREAL can inspect another joint without steering the operator’s view. Synchronizing the model with a working machine remains a future step.
+In this **offline spatial teleoperation prototype**, the Vision Pro operator watches the pin while an observer on XREAL turns to check the far joint. Follow all ten segments from the first pickup to the key sliding into place. The film closes with a look at how the Mac combines a panoramic point cloud with moving parts. Synchronizing the model with live machine pose and load readings is a future goal.
 
-[![Play Inside the ring, starting at the final opening in the tunnel lining](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/)
+[![Play Inside the Ring. A cyan alignment guide marks the target below the orange gripper](docs/images/inside-the-ring.jpg)](https://pengyixing.github.io/Immersive-Ring-Assembly/)
 
-**[▶ Inside the ring · 2 min 57 s](https://pengyixing.github.io/Immersive-Ring-Assembly/)** · English narration · English and Chinese captions<br>
-[MP4](docs/media/inside-the-ring.mp4) · [Bilingual transcript](docs/transcripts/inside-the-ring.md) · [English SRT](docs/transcripts/inside-the-ring.en.srt) · [Chinese SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
+**[▶ Inside the Ring · 2 min 38 s](https://pengyixing.github.io/Immersive-Ring-Assembly/)** · English narration · English and Chinese captions<br>
+[Download MP4](docs/media/inside-the-ring.mp4) · [Bilingual transcript](docs/transcripts/inside-the-ring.md) · [English SRT](docs/transcripts/inside-the-ring.en.srt) · [Chinese SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
 
-[0∶05 Three axes](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=5) · [0∶41 Gripper](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=41) · [0∶59 Haptics](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=59) · [1∶31 Two viewpoints](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=91) · [1∶55 Axial gap](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=115) · [2∶08 Synthetic example](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=128)
+[00∶05 Three axes](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=5) · [00∶41 Gripper control](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=41) · [00∶59 Haptics](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=59) · [01∶31 XREAL observer](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=91) · [01∶48 Key insertion](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=108) · [02∶08 Panorama to model](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=128) · [02∶21 PLC sync goals](https://pengyixing.github.io/Immersive-Ring-Assembly/?t=141)
 
 ## How the two projects fit together
 
@@ -135,6 +135,6 @@ The Mac estimates relative depth for visible surfaces and retains selected point
 | --- | --- | --- | --- |
 | Where is the joint? | Walk around the model, compare three offsets and inspect the estimated backdrop. | Video from a fixed 360° camera. | Register multiple sensors to a common frame and measure clearance in blind areas. |
 | Who can act? | One operator simulates carrying and placing all ten segments. A second person observes. | Gated commands on an unloaded erector. | Obtain loaded-operation authorization and calibrate machine kinematics. |
-| Did the machine move? | The model simulates contact and support transfer. The film uses synthetic timing records. | Separate video and control records, including [270 field snapshots](https://github.com/Pengyixing/tsjy-6.0/blob/main/paper-supplement/verification/S1_apparent_timing.csv). | Synchronize PLC pose and cylinder or load measurements, then verify motion independently. |
+| Did the machine move? | The film shows simulated locking, contact and transfer of support. | Separate video and control records, including [270 field snapshots](https://github.com/Pengyixing/tsjy-6.0/blob/main/paper-supplement/verification/S1_apparent_timing.csv). | Synchronize PLC pose and cylinder or load measurements, then verify motion independently. |
 
 **Keep evaluations isolated from operating equipment.** A simulated lock, a contact cue or a gateway reply cannot establish physical support, clearance or completed motion. Loaded field assembly and unattended operation remain future goals. See [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0) for the unloaded trial evidence.

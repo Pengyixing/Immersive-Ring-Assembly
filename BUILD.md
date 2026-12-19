@@ -6,7 +6,7 @@
 
 The steps below exercise the full-ring spatial teleoperation prototype offline. The model can also be used for operator rehearsal. Keep it isolated from live equipment. [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0) documents the unloaded field tests and gateway protocol.
 
-For a video-only demonstration, open [the player](https://pengyixing.github.io/Immersive-Ring-Assembly/) or double-click `docs/index.html` in an extracted archive. The player uses relative URLs. Keep the `media` and `images` folders beside the HTML file. The transcript links open GitHub.
+For a video-only demonstration, open [the player](https://pengyixing.github.io/Immersive-Ring-Assembly/) or double-click `docs/index.html` in an extracted archive. The player uses relative URLs. Keep the `media`, `images` and `transcripts` folders beside the HTML file. The transcript links open GitHub.
 
 The three source projects are independent. Use source control or a fresh folder for your own configuration. This snapshot omits signing teams, deployment credentials, the original drawings, the external XREAL SDK and user-specific connection settings. The Apple projects use example bundle IDs. Choose unique IDs and your own development team before testing on your devices.
 
@@ -60,7 +60,7 @@ The Mac and visionOS copies of `RingSite.usdz` have the same SHA-256 digest. Eac
 
 The Apple projects also passed `build-for-testing`. The viewer check compiled the ARM64 native decoder and the Java bridge and exercised Unity in a separate workspace. Re-run the selected suites in Xcode's Test navigator. The Mac set is `RingSessionTests`, `RingHandTests`, `RingContactTests`, `AssemblyReviewTests` and `ARFieldTests`. The visionOS set uses `Ring*`, `Beam*` and `LocalMediaLibraryTests`. The checks are not field measurements. The public builds were not installed over the existing on-device apps.
 
-Run `python3 tools/check_release.py` to check film hashes, timings (when ffprobe is installed), local Markdown links and shared mesh identity. The check does not contact equipment.
+Run `python3 tools/check_release.py` to check film hashes, bilingual caption timing, local Markdown links and shared mesh identity. With ffprobe installed it also checks durations, codecs and whether the embedded cover matches the player poster. The check does not contact equipment.
 
 ## 中文构建说明
 
@@ -68,10 +68,10 @@ Run `python3 tools/check_release.py` to check film hashes, timings (when ffprobe
 
 下面的步骤用于离线验证全环空间管控原型，也可用于操作演练。请与在役设备隔离。现场空载试验和网关协议见 [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0)。
 
-三端可分别构建。只看影片时，解压后打开 `docs/index.html`，保留旁边的 `media` 和 `images` 文件夹。公开副本使用独立的示例应用标识，未附签名团队、部署密钥、原始图纸或 XREAL 厂商 SDK。真机调试需选用自己的团队及应用标识。
+三端可分别构建。只看影片时，解压后打开 `docs/index.html`，保留旁边的 `media`、`images` 和 `transcripts` 文件夹。公开副本使用独立的示例应用标识，未附签名团队、部署密钥、原始图纸或 XREAL 厂商 SDK。真机调试需选用自己的团队及应用标识。
 
 1. **Mac**　工程最低目标为 macOS 26.3。本次用 Apple 芯片 Mac 和 Xcode 27.0 验证。打开 `macOS/tsjy.xcodeproj`，选择 `tsjy`。在「编辑方案 → 运行 → 参数」中加入 `--site-ring` 即可独立打开整环沙盘。上方第一节也提供了终端构建和启动命令。`--assembly-review` 打开带示例时序的演示台，`--scene-tool` 打开相机和重建工具。沙盘不依赖 Python。可选的场景重建依赖见 [requirements-scene.txt](macOS/requirements-scene.txt)，如用独立虚拟环境，需要在本地把解释器路径加入 [SiteSceneStore.swift](macOS/tsjy/SiteSceneStore.swift)。
 2. **Vision Pro**　最低目标为 visionOS 26.4。保留 `visionOS/Packages`，打开同级的 `tsjy-V.xcodeproj`，选择 `tsjy-V` 和兼容的模拟器或真机。退出其他全景空间，进入「现场模型 → 全沉浸与投射 → 全沉浸」。选「自动拼装」观看整环，选「进入现场」手动控钳。「召回面板」可找回控件，「自动选位」可恢复演示自动换位。手部追踪和实体手柄手感需要真机。
 3. **XREAL**　按[接收端说明](XREAL/README.md#中文)构建。Beam 和头显使用可互访的同一 Wi-Fi，离线模型同看无需现场 Mac。复核员可独立转头，接收端没有控钳入口。更换模型时需同时更新两份 `RingSite.usdz`、模型描述和手机端网格缓存，三端校验值须一致。
 
-公开副本通过了 Mac 32 项选定测试、visionOS 模拟器 109 项测试、Unity 42 项编辑器测试，并通过本机 TLS 握手、授权、错误配对拒绝、数据完整性与 1280 × 640 测试帧解码核对。两份 `RingSite.usdz` 的 SHA-256 一致，两端描述文件和 XREAL 网格缓存头均记录该摘要。测试覆盖模型流程、控制、接触恢复、同看、素材切换和视野调节。此次没有覆盖安装真机，也没有连接在役设备。运行 `python3 tools/check_release.py` 可检查模型一致性、本地文档链接和视频完整性。
+公开副本通过了 Mac 32 项选定测试、visionOS 模拟器 109 项测试、Unity 42 项编辑器测试，并通过本机 TLS 握手、授权、错误配对拒绝、数据完整性与 1280 × 640 测试帧解码核对。两份 `RingSite.usdz` 的 SHA-256 一致，两端描述文件和 XREAL 网格缓存头均记录该摘要。测试覆盖模型流程、控制、接触恢复、同看、素材切换和视野调节。此次没有覆盖安装真机，也没有连接在役设备。运行 `python3 tools/check_release.py` 可检查模型一致性、本地文档链接、视频完整性和双语字幕时间轴。安装 ffprobe 后，还会核对时长、编解码格式及内嵌封面与网页封面的一致性。

@@ -4,16 +4,16 @@
 
 **正面看，封顶块似乎已经对齐。沿隧道轴向还差多少？** 这次模型演示中还差 **1.434 米**。半径和回转角已经对上了，绕到侧面看拼缝，再核对轴向读数，就能看清这段距离。
 
-现场试验有两个限制。正面只有一个固定全景机位，举重钳会挡住拼缝。在役设备只允许空载遥操作，无法开展带载抓片和合环试验。[tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0) 记录了现场全景传输、Mac 网关、PLC 空载联调，以及分别跟踪画面和控制状态的双数字影子架构。
+现场只有一个固定的正面全景机位，举重钳会挡住拼缝。试验只允许空载遥操作，无法在真机上带片合环。[tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0) 记录了现场全景传输、Mac 网关、PLC 空载联调，以及分别跟踪画面和控制状态的双数字影子架构。
 
-本仓库把现场动作复刻到**离线全环空间管控原型**里。操作员在 Vision Pro 中控钳、带片、换位、合环，协同复核员用 XREAL 同时查看另一侧的拼缝。模型与真机位姿、载荷的实时同步仍待验证。
+在**离线全环空间管控原型**中，操作员用 Vision Pro 盯住锁销、控钳送片，复核员用 XREAL 从同一站位转头检查另一侧拼缝。影片从第一片送达讲到 K 块封顶，再展示 Mac 如何将全景点云与可动机构放在一起。真机位姿与载荷同步仍待验证。
 
-[![点击播放介绍片，从拱顶最后一道拼缝看起](docs/images/preview.gif)](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)
+[![点击播放《沉浸式管片拼装》。橙色举重钳悬在管片上方，青色虚影标出对位目标](docs/images/inside-the-ring.jpg)](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)
 
-**[▶ 沉浸式管片拼装 · 2 分 57 秒](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)** · 英文配音 · 中英双语字幕<br>
+**[▶ 沉浸式管片拼装 · 2 分 38 秒](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh)** · 英文旁白 · 中英双语字幕<br>
 [下载 MP4](docs/media/inside-the-ring.mp4) · [双语文稿](docs/transcripts/inside-the-ring.md) · [英文 SRT](docs/transcripts/inside-the-ring.en.srt) · [中文 SRT](docs/transcripts/inside-the-ring.zh-CN.srt)
 
-[00∶05 三轴偏差](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=5) · [00∶41 手动控钳](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=41) · [00∶59 震动提示](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=59) · [01∶31 协同复核](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=91) · [01∶55 轴向差值](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=115) · [02∶08 合成示例](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=128)
+[00∶05 三轴偏差](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=5) · [00∶41 手动控钳](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=41) · [00∶59 振动提示](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=59) · [01∶31 协同复核](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=91) · [01∶48 K 块封顶](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=108) · [02∶08 全景点云](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=128) · [02∶21 真机同步展望](https://pengyixing.github.io/Immersive-Ring-Assembly/?lang=zh&t=141)
 
 ## 两个仓库如何衔接
 
@@ -135,6 +135,6 @@ Mac 对可见表面估计相对深度，保留作业区外围的静态点云。�
 | --- | --- | --- | --- |
 | 拼缝在哪里 | 绕行看模型、核对三轴差值、查看点云背景。 | 固定机位全景采集和传输。 | 统一多源传感器坐标，实测盲区内的净空。 |
 | 谁可以操作 | 主操作员模拟带片合环，复核员独立观察。 | 受准入限制的空载指令。 | 取得带载抓片和拼装授权，标定真机多自由度运动学。 |
-| 设备是否真的动了 | 模拟接触和支承交接，片中时序记录为合成示例。 | 分别记录画面和控制状态，提供 [270 组现场快照](https://github.com/Pengyixing/tsjy-6.0/blob/main/paper-supplement/verification/S1_apparent_timing.csv)。 | 同步 PLC 位姿、油缸或载荷传感数据，独立核验机械动作。 |
+| 设备是否真的动了 | 片中锁钳、接触和支承交接均在离线模型中完成。 | 分别记录画面和控制状态，提供 [270 组现场快照](https://github.com/Pengyixing/tsjy-6.0/blob/main/paper-supplement/verification/S1_apparent_timing.csv)。 | 通过 PLC 同步设备位姿和油缸或载荷传感数据，独立核验机械动作。 |
 
 **评估环境应与在役设备隔离。** 模型锁钳、接触提示和网关回执均无法证明现场受力、实际净空或机械到位。真机带载合环与无人化拼装仍是后续目标。现场空载证据见 [tsjy-6.0](https://github.com/Pengyixing/tsjy-6.0)。

@@ -3,15 +3,15 @@ const repo = 'https://github.com/Pengyixing/Immersive-Ring-Assembly';
 const byId = id => document.getElementById(id);
 const video = byId('film');
 const start = byId('play');
-const revision = '0798a8a0';
+const revision = '563b6d4b';
 function asset(id,ext){
  const path=(ext==='jpg'?'images/':'media/')+id+'.'+ext;
  return id==='inside-the-ring' && location.protocol!=='file:' ? path+'?v='+revision : path;
 }
 const catalog = [
- ['inside-the-ring',177,'Inside the ring','沉浸式管片拼装','macOS · visionOS · XREAL',
- 'The key looks aligned from the front. Move to the side in the offline model and check the 1.434 m axial gap. An observer on XREAL can inspect the far joint while the operator watches the pin. The closing timing example uses synthetic data.',
- '固定机位看不到钳头背后的拼缝。进入离线模型，绕到侧面核对还差的 1.434 米。操作员盯住锁销，XREAL 复核员同时检查远侧拼缝。片尾时序示例使用合成数据。'],
+ ['inside-the-ring',158,'Inside the Ring','沉浸式管片拼装','Mac · Vision Pro · XREAL',
+ 'The key segment looks aligned from the front, yet it still has 1.434 m to travel. See the operator and the XREAL observer check different angles. Once the ring closes, see how the Mac builds the backdrop and which machine signals are still needed.',
+ '正面看似对齐，K 块沿轴向还差 1.434 米。操作员用 Vision Pro 盯住锁销，复核员用 XREAL 转头检查另一侧拼缝。十片合环后，片尾展示 Mac 如何生成点云背景，以及真机同步还需要哪些反馈。'],
  ['cutaway',54,'Full-ring cutaway','整环剖面','macOS',
  'Track one segment at a time from the overhead hoist to the trolley. The ring diagram shows the occupied seats and the shrinking opening at the crown.',
  '沿剖面追踪吊机卸片和小车送片。环位图记录已装块位，拱顶的缺口逐片缩小。'],
@@ -32,9 +32,18 @@ const catalog = [
  '复核员在操作员的同一站位独立转头，查看两侧走台。比较原生、广角、全览三档取景。转头画面由只读接收端在 Unity 中模拟。']
 ];
 const chapters=[
- [5,'Three axes','三轴偏差'],[20,'Fixed camera','固定机位'],[41,'Gripper','手动控钳'],
- [59,'Haptics','震动提示'],[67,'Inspect the pin','锁销复核'],[91,'Two viewpoints','协同复核'],
- [108,'The key','K 块封顶'],[115,'Axial gap','轴向差值'],[128,'Synthetic example','合成示例'],[156,'Timing chart','时延图表']
+ [0,'Opening','开场'],
+ [5,'Three axes','三轴偏差'],
+ [20,'Fixed camera','固定机位'],
+ [33,'Delivery','逐片送片'],
+ [41,'Gripper control','手动控钳'],
+ [59,'Haptics','振动提示'],
+ [67,'Pin alignment','锁销对位'],
+ [91,'XREAL observer','协同复核'],
+ [108,'Key insertion','K 块封顶'],
+ [115,'Axial gap','轴向归零'],
+ [128,'Panorama to model','全景点云'],
+ [141,'PLC sync goals','真机同步展望']
 ];
 const gallery=[['walkway-panel','A1 from the left walkway','从左侧走台观察 A1'],['sense','Gripper mode and the alignment target','控钳模式与对位目标'],['complete','Ten seated segments with the key at the crown','十片合环，K 块位于拱顶']];
 let lang='en', index=-1;
@@ -44,7 +53,7 @@ const time=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
 const el=(tag,txt)=>{const item=document.createElement(tag);if(txt)item.textContent=txt;return item};
 const image=(id,alt)=>{const im=el('img');im.src=asset(id,'jpg');im.alt=alt;return im};
 function jump(t){
- function seek(){video.currentTime=t;play()}
+ function seek(){video.currentTime=t;url(false,t);play()}
  if(video.readyState>=1)seek();else video.addEventListener('loadedmetadata',seek,{once:true});
 }
 function play(){
@@ -69,15 +78,17 @@ function localize(){
  byId('next-text').textContent=tr('Live assembly would require permission to carry a load, calibrated clearance and independent machine pose and load feedback.', '带载合环仍需现场授权、净空标定及独立的真机位姿和载荷反馈。离线确认无法证明机械到位。');
  byId('next-link').textContent=tr('Verification scope ↗','查看验证边界 ↗');
  byId('next-link').href=repo+tr('#what-would-live-synchronization-require','/blob/main/README.zh-CN.md#走向真机控态同步还缺什么');
- document.querySelector('meta[name="description"]').content=tr('Full-ring spatial teleoperation prototype for tunnel segment assembly. Inspect three-axis alignment, gripper controls and independent XREAL views. Companion to the unloaded field trials in tsjy-6.0.','沉浸式管片拼装的离线全环空间管控原型。绕行检查拼缝、三轴控钳、XREAL 只读协同复核，衔接 tsjy-6.0 现场空载试验。');
+ document.querySelector('meta[name="description"]').content=tr('Watch Inside the Ring (2 min 38 s). Inspect a hidden joint, operate the gripper and close a ten-segment ring in an offline model for Vision Pro, Mac and XREAL.','观看 2 分 38 秒的《沉浸式管片拼装》。在 Vision Pro、Mac 和 XREAL 的离线模型中绕行检查拼缝、控钳对位、协同复核，逐片完成十片合环。');
  byId('language').textContent=tr('中文','English');
  byId('language').lang=tr('zh-CN','en');
  byId('repository').href=repo+tr('','/blob/main/README.zh-CN.md');
  byId('browse').textContent=tr('Film library','视频目录');
  byId('stills').textContent=tr('From the visionOS simulator','visionOS 模拟器画面');
- byId('credit').textContent=tr('Offline spatial teleoperation prototype · Companion to tsjy-6.0 · Original music and AI English narration','全环空间管控原型 · 离线运行 · 现场空载试验见 tsjy-6.0 · 原创配乐与 AI 英文旁白');
+ byId('credit').textContent=tr('Offline prototype · Original score · AI English narration and cover artwork','离线全环原型 · 原创配乐 · AI 英文旁白与封面插画');
  byId('script').textContent=tr('Transcript ↗','双语文稿 ↗');
  byId('markers').setAttribute('aria-label',tr('Chapters','介绍片章节'));
+ byId('credits-link').textContent=tr('Film credits ↗','影片与素材说明 ↗');
+ byId('credits-link').href=repo+'/blob/main/NOTICES.md'+tr('#public-demonstration-materials','#中文说明');
  byId('error').textContent=tr('Unable to play here. Try the MP4 link above.','播放失败，请尝试上方的 MP4 链接。');
  byId('photos').replaceChildren(...gallery.map(([id,e,c])=>{
   const link=el('a'),fig=el('figure');
@@ -93,11 +104,12 @@ function localize(){
   return b;
  }));
 }
-function url(save){
+function url(save,t){
  const u=new URL(location.href);
  u.searchParams.set('film',catalog[index][0]);
  u.searchParams.set('lang',lang);
- u.searchParams.delete('t');
+ if(save||t===0)u.searchParams.delete('t');
+ else if(t>0)u.searchParams.set('t',String(t));
  if(location.protocol!=='file:')history[save?'pushState':'replaceState']({},'',u);
 }
 function load(i,run=false){
@@ -109,7 +121,7 @@ function load(i,run=false){
  document.title=text+tr(' · Spatial teleoperation prototype',' · 全环空间管控原型');
  byId('label').textContent=(i===0?tr('Offline full-ring prototype','离线全环原型'):tr('Short film','短片'))+'   /   '+time(len);
  byId('summary').textContent=tr(about,aboutCN);
- byId('source').textContent=i===0?tr('English audio · EN + 中文 captions','英文配音 · 中英双语字幕'):platform+'   /   '+tr('EN + 中文','中英双语');
+ byId('source').textContent=i===0?tr('English narration · EN + 中文 captions','英文旁白 · 中英双语字幕'):platform+'   /   '+tr('EN + 中文','中英双语');
  byId('srt').hidden=i!==0;
  byId('srt').href='transcripts/inside-the-ring.en.srt'+(location.protocol==='file:'?'':'?v='+revision);
  byId('srt').textContent=tr('↓ English SRT','↓ 英文字幕');
@@ -140,13 +152,17 @@ function sync(){
  const i=Math.max(0,catalog.findIndex(([id])=>id===params.get('film')));
  localize();load(i);
  const t=Number(params.get('t'));
- if(t>0 && t<catalog[i][1])video.currentTime=t;
+ if(t>0 && t<catalog[i][1]){
+  video.currentTime=t;
+  mark();
+ }
 }
 start.onclick=play;
 video.onplaying=()=>start.hidden=true;
 video.onended=()=>start.hidden=false;
 video.onerror=()=>{start.hidden=true;byId('error').hidden=false};
 video.ontimeupdate=mark;
+video.onseeked=mark;
 byId('language').onclick=()=>{lang=tr('zh','en');localize();load(index);url(false)};
 window.onpopstate=sync;
 sync();
